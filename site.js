@@ -96,6 +96,7 @@ function landscape(data, year) {
 }
 
 function overview(data) {
+  $("#metric-period").textContent = dateLabel(data.start) + " – " + dateLabel(data.end);
   const prs = data.rows.filter(row => row.kind === "pr");
   const metrics = {prs:prs.length, merged:prs.filter(row => row.state === "merged").length,
     issues:data.rows.length-prs.length, repos:new Set(data.rows.map(row => row.repo)).size};

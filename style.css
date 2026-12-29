@@ -54,6 +54,7 @@ h1 span{color:#488861}
 .plot-tooltip{position:absolute;bottom:2px;left:50%;transform:translateX(-50%);padding:4px 8px;border-radius:4px;background:#143f31;color:#fff;white-space:nowrap;font:10px var(--mono);pointer-events:none}
 .terrain-foot{font-size:10px;color:var(--body);border-top:1px solid #dce6dc;padding-top:10px}
 .scale{gap:3px}.scale i{width:9px;height:9px;border-radius:2px;background:#e2eadf}.scale i:nth-child(2){background:#c7ddc0}.scale i:nth-child(3){background:#82b68a}.scale i:nth-child(4){background:#478f6b}.scale i:nth-child(5){background:#236245}.scale i:first-child{margin-left:3px}.scale i:last-child{margin-right:3px}
+.metrics-caption{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:3px 12px;margin-bottom:9px;color:var(--body);font:11px var(--mono)}
 .metric-strip{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:9px;padding:20px 0;background:#fcfdfb}
 .metric{gap:15px;padding:1px clamp(12px,2.6vw,39px);border-right:1px solid var(--line)}
 .metric:last-child{border:0}.metric:hover b{color:var(--green)}

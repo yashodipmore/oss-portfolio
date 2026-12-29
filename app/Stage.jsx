@@ -60,21 +60,14 @@ export default function Stage({ disk = false }) {
       function draw() {
         frame = 0;
         if (!visible || !model || disposed) return;
-        const rect = (
-            disk ? host.closest("section") : host
-          ).getBoundingClientRect(),
-          progress = Math.max(
-            0,
-            Math.min(
-              1,
-              disk
-                ? (window.innerHeight - rect.top) /
-                    (window.innerHeight + rect.height)
-                : window.scrollY / (rect.height * 1.3),
-            ),
-          );
+        const rect = host.closest("section").getBoundingClientRect();
+        const progress = T.MathUtils.clamp(
+          (window.innerHeight - rect.top) / (window.innerHeight + rect.height),
+          0,
+          1,
+        );
         model.rotation.y =
-          turn.current + (disk ? (progress - 0.5) * 2.5 : progress * 1.35);
+          turn.current + (progress - 0.5) * (disk ? 2.5 : 1.35);
         model.rotation.x = progress * 0.09;
         if (disk && cover && board) {
           const lift = T.MathUtils.smoothstep(progress, 0.08, 0.55);

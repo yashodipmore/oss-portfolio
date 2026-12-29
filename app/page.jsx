@@ -143,7 +143,14 @@ export default function Home() {
             <MapPin size={14} /> Gurugram, India
           </div>
         </div>
-        <Stage />
+        <img
+          className="portrait"
+          src={asset("assets/yashodip-sketch.webp")}
+          width={1254}
+          height={1254}
+          fetchPriority="high"
+          alt="Ink sketch of Yashodip More against an orange brushstroke"
+        />
       </section>
       <section className="metrics" aria-label="Two-year GitHub activity">
         {metrics.map(([Icon, n, label, filter]) => (
@@ -226,21 +233,24 @@ export default function Home() {
         <h2>
           Projects<span>.</span>
         </h2>
-        <div className="cards">
-          {projects.map(([Icon, name, repo, desc]) => (
-            <a
-              className="card reveal"
-              key={repo}
-              href={"https://github.com/yashodipmore/" + repo}
-            >
-              <div className="cardtop">
-                <Icon />
-                <ArrowUpRight />
-              </div>
-              <h3>{name}</h3>
-              <p>{desc}</p>
-            </a>
-          ))}
+        <div className="project-layout">
+          <Stage />
+          <div className="cards">
+            {projects.map(([Icon, name, repo, desc]) => (
+              <a
+                className="card reveal"
+                key={repo}
+                href={"https://github.com/yashodipmore/" + repo}
+              >
+                <div className="cardtop">
+                  <Icon />
+                  <ArrowUpRight />
+                </div>
+                <h3>{name}</h3>
+                <p>{desc}</p>
+              </a>
+            ))}
+          </div>
         </div>
       </section>
       <section className="section credentials">

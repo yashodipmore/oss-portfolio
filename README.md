@@ -43,7 +43,7 @@ The [dataset](public/data/activity.json) includes the original GitHub URLs, auth
 
 ## Workstation and activity
 
-Editable Blender scenes are in `tools/workstation.blend` and `tools/archive-disk.blend`. Its GLB and studio render are served from `public/models/`. Drag or use the rotation button to inspect the model. Scrolling rotates it through the hero. Reduced-motion visitors see the Blender render. The annual chart shows monthly totals for public commits, repository creation, issues, pull requests and reviews.
+Editable Blender scenes are in `tools/workstation.blend` and `tools/archive-disk.blend`. Its GLB and studio render are served from `public/models/`. Drag or use the rotation button to inspect the model. Scroll through Experience and Projects to rotate the models. Reduced-motion visitors see the Blender render. The annual chart shows monthly totals for public commits, repository creation, issues, pull requests and reviews.
 
 ## Development
 

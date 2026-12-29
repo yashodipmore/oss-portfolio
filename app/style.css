@@ -1,19 +1,17 @@
-@font-face {
-  font-family: DM;
-  src: url("../public/assets/fonts/dm-sans.woff2") format("woff2");
-  font-weight: 100 1000;
-  font-display: swap;
-}
+@import "@fontsource/poppins/latin-400.css";
+@import "@fontsource/poppins/latin-500.css";
+@import "@fontsource/poppins/latin-600.css";
+@import "@fontsource/poppins/latin-700.css";
 :root {
   --ink: #20221f;
   --sub: #575c55;
   --orange: #bf4721;
   --line: #dedfd9;
-  --mono: ui-monospace, monospace;
+  --font: Poppins, sans-serif;
   color: var(--ink);
   background: #fff;
   font:
-    16px/1.5 DM,
+    16px/1.5 Poppins,
     Arial,
     sans-serif;
   scroll-behavior: smooth;
@@ -146,7 +144,7 @@ figcaption,
 .place,
 small,
 .result {
-  font: 11px/1.5 var(--mono);
+  font: 11px/1.5 var(--font);
 }
 .kicker,
 .stage-label {
@@ -161,15 +159,15 @@ small,
   border-radius: 2px;
 }
 .hero h1 {
-  font-size: clamp(72px, 7.4vw, 119px);
-  line-height: 0.89;
-  letter-spacing: -0.085em;
-  font-weight: 670;
+  font-size: clamp(56px, 6.55vw, 98px);
+  line-height: 1.02;
+  letter-spacing: -0.059em;
+  font-weight: 600;
   margin: 22px 0;
 }
 .lead {
-  font-size: clamp(16px, 1.3vw, 20px);
-  line-height: 1.48;
+  font-size: clamp(15px, 1.2vw, 18px);
+  line-height: 1.7;
   max-width: 460px;
   color: var(--sub);
 }
@@ -202,14 +200,14 @@ strong {
 .stage {
   isolation: isolate;
   position: relative;
-  background-color: #f5f3ed;
+  background-color: #faf8f4;
   background-image:
     linear-gradient(#bcb8ab24 1px, transparent 1px),
     linear-gradient(90deg, #bcb8ab24 1px, transparent 1px);
-  background-size: 24px 24px;
+  background-size: 32px 32px;
   border: 1px solid #dedbd2;
-  border-radius: 16px;
-  aspect-ratio: 1.55;
+  border-radius: 24px;
+  aspect-ratio: 1.34;
   overflow: hidden;
 }
 .orb {
@@ -266,7 +264,7 @@ figcaption {
 }
 .stage-label {
   top: 16px;
-  font-size: 9px;
+  font-size: 10px;
   color: #524f43;
 }
 .stage-label svg {
@@ -335,9 +333,9 @@ figcaption button {
 h2 {
   font-size: clamp(36px, 3.55vw, 57px);
   line-height: 1.08;
-  letter-spacing: -0.065em;
+  letter-spacing: -0.046em;
   margin: 8px 0 22px;
-  font-weight: 620;
+  font-weight: 600;
 }
 .cards {
   display: grid;
@@ -392,7 +390,7 @@ small {
 h3 {
   font-size: 23px;
   line-height: 1.2;
-  letter-spacing: -0.8px;
+  letter-spacing: -0.45px;
   margin: 6px 0;
 }
 .card p,
@@ -406,7 +404,7 @@ h3 {
   border-top: 1px solid var(--line);
   margin-top: auto;
   padding-top: 12px;
-  font: 11px var(--mono);
+  font: 11px var(--font);
 }
 .card p {
   padding-bottom: 18px;
@@ -621,10 +619,10 @@ details p {
     content: " ";
   }
   .hero h1 {
-    font-size: clamp(54px, 11.5vw, 76px);
+    font-size: clamp(35px, 10.5vw, 64px);
   }
   .stage {
-    aspect-ratio: 1.45;
+    aspect-ratio: 1.21;
   }
   .buttons {
     margin: 16px 0 10px;
@@ -697,7 +695,7 @@ details p {
   margin-top: 9px;
 }
 .activity label {
-  font: 12px var(--mono);
+  font: 12px var(--font);
 }
 .activity select {
   padding: 3px 8px;
@@ -739,7 +737,7 @@ details p {
 }
 .disk {
   max-width: 370px;
-  aspect-ratio: 1.5;
+  aspect-ratio: 1.03;
   background-color: #edf1ed;
 }
 .disk .orb {
@@ -754,8 +752,121 @@ details p {
 }
 @media (max-width: 650px) {
   .disk {
-    aspect-ratio: 2;
+    aspect-ratio: 1.26;
     max-width: none;
     margin-bottom: 12px;
+  }
+}
+
+.hero .intro {
+  min-width: 0;
+}
+.hero .stage {
+  background-image: radial-gradient(#aa9b8144 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+.stage .ground {
+  bottom: 12%;
+  left: 12%;
+  width: 76%;
+  height: 18%;
+  filter: blur(17px);
+}
+.stage-label,
+figcaption {
+  letter-spacing: 0.03em;
+  font-size: 11px;
+  font-weight: 500;
+}
+.stage-label {
+  top: 18px;
+  left: 20px;
+}
+figcaption button:hover {
+  background: white;
+  border-color: var(--orange);
+}
+.card h3,
+.job h3,
+.credentials h3 {
+  font-weight: 600;
+}
+.card small,
+.job small,
+.metrics small,
+.record small {
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+.record > div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.record h3 {
+  font-weight: 500;
+  line-height: 1.5;
+}
+.metrics b {
+  font-weight: 600;
+  letter-spacing: -0.04em;
+}
+.buttons {
+  flex-wrap: wrap;
+}
+@media (max-width: 850px) {
+  .nav,
+  nav {
+    gap: 14px;
+  }
+  .nav a {
+    font-size: 12px;
+  }
+  .hero .buttons {
+    gap: 8px;
+  }
+  .hero .buttons a {
+    font-size: 12px;
+    padding: 11px 12px;
+  }
+  .metrics a {
+    padding: 0 6%;
+  }
+}
+@media (max-width: 480px) {
+  .hero .stage {
+    aspect-ratio: 1.13;
+  }
+  .stage-label,
+  figcaption {
+    font-size: 10px;
+  }
+  .hero .buttons a {
+    font-size: 11px;
+    padding: 11px 10px;
+  }
+  .hero h1 {
+    font-size: 10.8vw;
+  }
+  .sectionhead {
+    align-items: start;
+    flex-direction: column;
+    gap: 0;
+    margin-bottom: 16px;
+  }
+  .sectionhead h2 {
+    margin-bottom: 10px;
+  }
+  .record img {
+    width: 20px;
+    height: 20px;
+  }
+  .record small {
+    font-size: 10px;
+  }
+  .activity h2 {
+    font-size: 32px;
+  }
+  .archive h1 {
+    font-size: 10vw;
   }
 }

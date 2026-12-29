@@ -2,3 +2,5 @@ node_modules/
 .next/
 out/
 *.blend1
+.vercel
+.env*

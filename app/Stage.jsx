@@ -33,25 +33,36 @@ export default function Stage({ disk = false }) {
       });
       renderer.setPixelRatio(Math.min(devicePixelRatio, 1.65));
       renderer.setClearColor(0, 0);
+      renderer.shadowMap.enabled = true;
+      renderer.shadowMap.type = T.PCFShadowMap;
       const scene = new T.Scene(),
         camera = new T.OrthographicCamera(-3, 3, 3, -3, 0.1, 50);
-      camera.position.set(5, 4.5, 9);
-      camera.lookAt(0, 1.45, 0.5);
-      scene.add(new T.HemisphereLight(0xfffcf0, 0x999d9f, 2.5));
-      const light = new T.DirectionalLight(0xfffaf0, 2.5);
+      camera.position.set(4.6, disk ? 7.5 : 5.6, 9);
+      camera.lookAt(disk ? 0 : 0.16, disk ? 1.48 : 1.15, disk ? 0 : 0.77);
+      scene.add(new T.HemisphereLight(0xfffcf0, 0x999d9f, 1.72));
+      const light = new T.DirectionalLight(0xfffaf0, 2.25);
       light.position.set(-3, 7, 5);
+      light.castShadow = true;
+      light.shadow.mapSize.set(1024, 1024);
+      light.shadow.normalBias = 0.018;
+      light.shadow.bias = -0.00025;
+      light.shadow.radius = 3;
       scene.add(light);
       const edge = new T.DirectionalLight(0xffdbbb, 1);
       edge.position.set(5, 3, -3);
       scene.add(edge);
-      let model,
+      let cover,
+        board,
+        model,
         frame = 0,
         x = null,
         visible = true;
       function draw() {
         frame = 0;
         if (!visible || !model || disposed) return;
-        const rect = (disk ? host.closest("section") : host).getBoundingClientRect(),
+        const rect = (
+            disk ? host.closest("section") : host
+          ).getBoundingClientRect(),
           progress = Math.max(
             0,
             Math.min(
@@ -65,6 +76,13 @@ export default function Stage({ disk = false }) {
         model.rotation.y =
           turn.current + (disk ? (progress - 0.5) * 2.5 : progress * 1.35);
         model.rotation.x = progress * 0.09;
+        if (disk && cover && board) {
+          const lift = T.MathUtils.smoothstep(progress, 0.08, 0.55);
+          cover.position.y = 1.38 * lift;
+          cover.position.x = -0.46 * lift;
+          cover.rotation.z = 0.15 * lift;
+          board.position.y = -0.91 * lift;
+        }
         renderer.render(scene, camera);
       }
       function schedule() {
@@ -74,7 +92,9 @@ export default function Stage({ disk = false }) {
         const w = host.clientWidth,
           h = host.clientHeight;
         renderer.setSize(w, h);
-        const half = Math.max(2.78, (3.1 * h) / w);
+        const half = disk
+          ? Math.max(3.36, (3.15 * h) / w)
+          : Math.max(3.14, (4.76 * h) / w);
         camera.top = half;
         camera.bottom = -half;
         camera.right = (half * w) / h;
@@ -125,6 +145,7 @@ export default function Stage({ disk = false }) {
         host.removeEventListener("lostpointercapture", up);
         cancelAnimationFrame(frame);
         release(model);
+        light.shadow.dispose();
         renderer.dispose();
         renderer.domElement.remove();
       };
@@ -136,6 +157,14 @@ export default function Stage({ disk = false }) {
         return;
       }
       model = gltf.scene;
+      cover = model.getObjectByName("CoverAssembly");
+      board = model.getObjectByName("BoardAssembly");
+      model.traverse((node) => {
+        if (node.isMesh) {
+          node.castShadow = true;
+          node.receiveShadow = true;
+        }
+      });
       scene.add(model);
       size();
       draw();
@@ -161,7 +190,7 @@ export default function Stage({ disk = false }) {
   return (
     <figure className={disk ? "stage disk" : "stage"}>
       <div className="stage-label">
-        <Box size={14} /> {disk ? "3.5″ ARCHIVE DISK" : "BLENDER WORKSTATION"}
+        <Box size={14} /> {disk ? "Inside the archive" : "Developer desk"}
       </div>
       <div className="orb" />
       <div className="ground" />
@@ -170,7 +199,7 @@ export default function Stage({ disk = false }) {
         src={asset("models/" + filename + ".png")}
         alt={
           disk
-            ? "Graphite archive disk with a metal shutter and orange paper label"
+            ? "Exploded hard drive with silver platters, copper contacts and a circuit board"
             : "Ivory 3D desktop computer with a green terminal and orange keyboard accents"
         }
       />
@@ -182,8 +211,8 @@ export default function Stage({ disk = false }) {
       />
       <figcaption>
         <span>
-          <MousePointer2 size={13} />
-          {live ? "Drag to rotate" : "Studio render"}
+          {live && <MousePointer2 size={13} />}
+          {live ? "Drag to rotate" : ""}
         </span>
         {live && (
           <button

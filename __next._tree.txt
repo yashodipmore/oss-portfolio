@@ -1,0 +1,10 @@
+:HL["/oss-portfolio/_next/static/chunks/1-eznsm1fah61.css","style"]
+:HC["/",""]
+:HL["/oss-portfolio/assets/owners/google-gemini.webp","image"]
+:HL["/oss-portfolio/assets/owners/langchain-ai.webp","image"]
+:HL["/oss-portfolio/assets/owners/riscv.webp","image"]
+:HL["/oss-portfolio/assets/owners/dunnhumby.webp","image"]
+:HL["/oss-portfolio/assets/owners/CodeForGoodTech.webp","image"]
+:HL["/oss-portfolio/assets/owners/annam-ai.webp","image"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"eTuEBbGuX3E8YS3oqIXGC","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

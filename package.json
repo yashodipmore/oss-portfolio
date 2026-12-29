@@ -1,0 +1,32 @@
+{
+  "name": "oss-portfolio",
+  "version": "1.0.0",
+  "description": "Next.js engineering portfolio with an original Blender workstation",
+  "scripts": {
+    "build": "next build",
+    "dev": "next dev",
+    "build:pages": "NEXT_PUBLIC_BASE_PATH=/oss-portfolio next build",
+    "deploy:pages": "npm run build:pages && gh-pages --dotfiles -d out"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yashodipmore/oss-portfolio.git"
+  },
+  "author": "",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/yashodipmore/oss-portfolio/issues"
+  },
+  "homepage": "https://github.com/yashodipmore/oss-portfolio#readme",
+  "dependencies": {
+    "lucide-react": "^1.96.0",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
+  },
+  "private": true
+}

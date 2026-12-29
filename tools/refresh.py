@@ -84,7 +84,7 @@ def main():
         count_days(days, start, end)
         start = end + dt.timedelta(days=1)
     result = dict(user=USER, start=str(START), end=str(END), rows=rows, associated=associated, days=dict(sorted(days.items())))
-    (ROOT / "data/activity.json").write_text(json.dumps(result, indent=2, ensure_ascii=False) + "\n")
+    (ROOT / "public/data/activity.json").write_text(json.dumps(result, indent=2, ensure_ascii=False) + "\n")
 
 
 if __name__ == "__main__":

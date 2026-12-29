@@ -1,8 +1,8 @@
 # Yashodip More
 
-[Portfolio](https://yashodipmore.github.io/oss-portfolio/) · [Contribution archive](https://yashodipmore.github.io/oss-portfolio/contributions.html)
+[Portfolio](https://yashodipmore.github.io/oss-portfolio/) · [Contribution archive](https://yashodipmore.github.io/oss-portfolio/contributions/)
 
-Engineering experience, projects, and a searchable archive of public GitHub work. The site is plain HTML, CSS, and JavaScript. Fonts, icons, owner avatars, and the activity snapshot are served from the repository.
+Engineering experience, projects, and a searchable archive of public GitHub work. Built with the Next.js App Router, React, and Three.js. The scroll-driven workstation is modeled in Blender. Fonts, icons, owner avatars, and the activity snapshot are served from the repository.
 
 ## Two-year activity review
 
@@ -14,7 +14,7 @@ From 29 December 2024 through 29 December 2026 UTC, Yashodip opened 31 PRs and 3
 | LangChain | [Preserve the caller’s process group](https://github.com/langchain-ai/langchain/pull/36359) and [fix package Makefile paths](https://github.com/langchain-ai/langchain/pull/36333) |
 | RISC-V ISA Manual | [Correct privileged navigation labels](https://github.com/riscv/riscv-isa-manual/pull/2797) |
 
-The [dataset](data/activity.json) includes the original GitHub URLs, author, creation time, closing time, and merge time. Records are selected by their creation date and classified by their state at collection. GitHub also returned six Copilot-authored PRs. The archive lists them separately. GitHub records [Gemini CLI PR #20604](https://github.com/google-gemini/gemini-cli/pull/20604) as closed without a merge.
+The [dataset](public/data/activity.json) includes the original GitHub URLs, author, creation time, closing time, and merge time. Records are selected by their creation date and classified by their state at collection. GitHub also returned six Copilot-authored PRs. The archive lists them separately. GitHub records [Gemini CLI PR #20604](https://github.com/google-gemini/gemini-cli/pull/20604) as closed without a merge.
 
 ## Repository breakdown
 
@@ -41,14 +41,14 @@ The [dataset](data/activity.json) includes the original GitHub URLs, author, cre
 | [yashodipmore/Nokia-Challenge_Sarthak](https://github.com/yashodipmore/Nokia-Challenge_Sarthak) | 0 | 0 | 0 | 0 | 1 |
 | [yashodipmore/Portfolio](https://github.com/yashodipmore/Portfolio) | 1 | 0 | 0 | 0 | 0 |
 
-## Activity landscape
+## Workstation and activity
 
-Each column represents half a month and each row a weekday. Height and shading represent the number of public activities in that cell on a logarithmic scale. Choose a year to change the view. The chart includes authored issues and PRs, GitHub-counted commit and review contributions, and public repository creation. The archive covers authored issues and pull requests in personal and upstream repositories. Private activity and comments are outside this snapshot.
+Editable Blender scenes are in `tools/workstation.blend` and `tools/archive-disk.blend`. Its GLB and studio render are served from `public/models/`. Drag or use the rotation button to inspect the model. Scrolling rotates it through the hero. Reduced-motion visitors see the Blender render. The annual chart shows monthly totals for public commits, repository creation, issues, pull requests and reviews.
 
-## Local preview
+## Development
 
-Run `python3 -m http.server 8000` in the repository root and open <http://localhost:8000>.
+Run `npm ci` and `npm run dev`. For GitHub Pages run `npm run build:pages` and inspect the export in `out/`. Run `npm run deploy:pages` to build and publish the export to the configured `gh-pages` branch.
 
 To refresh the public dataset, run `python3 tools/refresh.py` with an authenticated GitHub CLI available as `gh`, or set `GH_BIN` to its path. The script queries the rolling two-year window and checks pagination before replacing the snapshot. Update this dated review separately when refreshing.
 
-The professional history comes from Yashodip’s CV. Repository owner avatars come from the corresponding GitHub profiles. Interface icons come from Lucide. The GitHub mark identifies GitHub links. Font and icon licenses are included under `assets/`.
+The professional history comes from Yashodip’s CV. Repository owner avatars come from the corresponding GitHub profiles. Interface icons come from Lucide. The GitHub mark identifies GitHub links. Font and icon licenses are included under `public/assets/`.

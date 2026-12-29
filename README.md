@@ -1,0 +1,54 @@
+# Yashodip More
+
+[Portfolio](https://yashodipmore.github.io/oss-portfolio/) · [Contribution archive](https://yashodipmore.github.io/oss-portfolio/contributions.html)
+
+Engineering experience, projects, and a searchable archive of public GitHub work. The site is plain HTML, CSS, and JavaScript. Fonts, icons, owner avatars, and the activity snapshot are served from the repository.
+
+## Two-year activity review
+
+From 29 December 2024 through 29 December 2026 UTC, Yashodip opened 31 PRs and 31 issues across 20 public repositories. Of the PRs, 16 merged, 13 closed without a merge, and 2 were open at collection time. Of the issues, 14 were closed and 17 were open.
+
+| Project | Selected merged work |
+| --- | --- |
+| Gemini CLI | [Enable deprecated settings removal by default](https://github.com/google-gemini/gemini-cli/pull/20682) |
+| LangChain | [Preserve the caller’s process group](https://github.com/langchain-ai/langchain/pull/36359) and [fix package Makefile paths](https://github.com/langchain-ai/langchain/pull/36333) |
+| RISC-V ISA Manual | [Correct privileged navigation labels](https://github.com/riscv/riscv-isa-manual/pull/2797) |
+
+The [dataset](data/activity.json) includes the original GitHub URLs, author, creation time, closing time, and merge time. Records are selected by their creation date and classified by their state at collection. GitHub also returned six Copilot-authored PRs. The archive lists them separately. GitHub records [Gemini CLI PR #20604](https://github.com/google-gemini/gemini-cli/pull/20604) as closed without a merge.
+
+## Repository breakdown
+
+| Repository | Merged PRs | Closed PRs | Open PRs | Closed issues | Open issues |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 1 | 5 | 0 | 5 | 0 |
+| [kumavatkomal/Bookify](https://github.com/kumavatkomal/Bookify) | 7 | 0 | 2 | 0 | 0 |
+| [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | 2 | 0 | 0 | 2 | 1 |
+| [seetadev/Govt-billing-solution-MVP](https://github.com/seetadev/Govt-billing-solution-MVP) | 0 | 3 | 0 | 0 | 2 |
+| [microsoft/copilot-sdk](https://github.com/microsoft/copilot-sdk) | 0 | 0 | 0 | 0 | 4 |
+| [Shahid6174/QBC](https://github.com/Shahid6174/QBC) | 0 | 0 | 0 | 2 | 2 |
+| [riscv/riscv-isa-manual](https://github.com/riscv/riscv-isa-manual) | 1 | 0 | 0 | 1 | 1 |
+| [yashodipmore/Govt-Billing-Solution-MVP-InAppPurchase](https://github.com/yashodipmore/Govt-Billing-Solution-MVP-InAppPurchase) | 0 | 0 | 0 | 0 | 3 |
+| [yashodipmore/Reimbursement_management_Sarthak](https://github.com/yashodipmore/Reimbursement_management_Sarthak) | 3 | 0 | 0 | 0 | 0 |
+| [anomalyco/opencode](https://github.com/anomalyco/opencode) | 0 | 0 | 0 | 1 | 1 |
+| [kumavatkomal/Komal-Portfolio](https://github.com/kumavatkomal/Komal-Portfolio) | 1 | 1 | 0 | 0 | 0 |
+| [processing/p5.js-web-editor](https://github.com/processing/p5.js-web-editor) | 0 | 0 | 0 | 2 | 0 |
+| [seetadev/GovtInvoice](https://github.com/seetadev/GovtInvoice) | 0 | 1 | 0 | 0 | 1 |
+| [AOSSIE-Org/OpenPeerChat-flutter](https://github.com/AOSSIE-Org/OpenPeerChat-flutter) | 0 | 0 | 0 | 1 | 0 |
+| [layer5io/sistent](https://github.com/layer5io/sistent) | 0 | 1 | 0 | 0 | 0 |
+| [processing/processing-website](https://github.com/processing/processing-website) | 0 | 1 | 0 | 0 | 0 |
+| [Tejaspatil1175/TESCO](https://github.com/Tejaspatil1175/TESCO) | 0 | 1 | 0 | 0 | 0 |
+| [yashodipmore/Govt_Billing_Solution_MVP](https://github.com/yashodipmore/Govt_Billing_Solution_MVP) | 0 | 0 | 0 | 0 | 1 |
+| [yashodipmore/Nokia-Challenge_Sarthak](https://github.com/yashodipmore/Nokia-Challenge_Sarthak) | 0 | 0 | 0 | 0 | 1 |
+| [yashodipmore/Portfolio](https://github.com/yashodipmore/Portfolio) | 1 | 0 | 0 | 0 | 0 |
+
+## Activity landscape
+
+Each column represents half a month and each row a weekday. Height and shading represent the number of public activities in that cell on a logarithmic scale. Choose a year to change the view. The chart includes authored issues and PRs, GitHub-counted commit and review contributions, and public repository creation. The archive covers authored issues and pull requests in personal and upstream repositories. Private activity and comments are outside this snapshot.
+
+## Local preview
+
+Run `python3 -m http.server 8000` in the repository root and open <http://localhost:8000>.
+
+To refresh the public dataset, run `python3 tools/refresh.py` with an authenticated GitHub CLI available as `gh`, or set `GH_BIN` to its path. The script queries the rolling two-year window and checks pagination before replacing the snapshot. Update this dated review separately when refreshing.
+
+The professional history comes from Yashodip’s CV. Repository owner avatars come from the corresponding GitHub profiles. Interface icons come from Lucide. The GitHub mark identifies GitHub links. Font and icon licenses are included under `assets/`.

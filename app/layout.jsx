@@ -1,4 +1,5 @@
 import Link from "next/link";
+import BackgroundMusic from "./BackgroundMusic";
 import { ArrowUpRight } from "lucide-react";
 import { asset } from "./paths";
 import "./style.css";
@@ -31,6 +32,7 @@ export default function Layout({ children }) {
               <Link href="/#experience">Experience</Link>
               <Link href="/#projects">Projects</Link>
             </nav>
+            <BackgroundMusic src={asset("audio/background.mp3")} />
             <a className="github" href="https://github.com/yashodipmore">
               GitHub <ArrowUpRight size={16} />
             </a>

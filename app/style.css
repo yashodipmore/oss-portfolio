@@ -916,3 +916,31 @@ figcaption button:hover {
     aspect-ratio: 1.16;
   }
 }
+
+.soundtrack button {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: white;
+}
+
+.soundtrack button:hover {
+  color: var(--orange);
+}
+
+.nav:has(.soundtrack) {
+  column-gap: 14px;
+}
+
+@media (max-width: 650px) {
+  .soundtrack {
+    margin-left: auto;
+  }
+
+  .soundtrack + .github {
+    margin-left: 0;
+  }
+}

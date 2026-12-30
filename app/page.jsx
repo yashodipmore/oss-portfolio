@@ -12,6 +12,7 @@ import {
   PanelsTopLeft,
 } from "lucide-react";
 import Stage from "./Stage";
+import ContributionPortrait from "./ContributionPortrait";
 import Activity from "./Activity";
 import data from "../public/data/activity.json";
 import { asset } from "./paths";
@@ -118,15 +119,15 @@ export default function Home() {
       <section className="hero">
         <div className="intro">
           <p className="kicker">
-            <i /> SOFTWARE ENGINEER
+            <i /> SOFTWARE ENGINEER · OPEN SOURCE
           </p>
           <h1>
             Yashodip <br />
             More<span>.</span>
           </h1>
           <p className="lead">
-            Building cloud platforms at <strong>dunnhumby</strong> and
-            contributing to the open-source tools developers rely on.
+            I build cloud platforms at <strong>dunnhumby</strong> and contribute
+            to developer tools like Gemini CLI and LangChain.
           </p>
           <div className="buttons">
             <Link className="primary" href="/contributions/">
@@ -143,14 +144,7 @@ export default function Home() {
             <MapPin size={14} /> Gurugram, India
           </div>
         </div>
-        <img
-          className="portrait"
-          src={asset("assets/yashodip-sketch.webp")}
-          width={1254}
-          height={1254}
-          fetchPriority="high"
-          alt="Ink sketch of Yashodip More against an orange brushstroke"
-        />
+        <ContributionPortrait />
       </section>
       <section className="metrics" aria-label="Two-year GitHub activity">
         {metrics.map(([Icon, n, label, filter]) => (

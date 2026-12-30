@@ -133,10 +133,10 @@ nav a,
 }
 .hero {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 0.9fr 1.1fr;
   gap: clamp(20px, 3.5vw, 60px);
   align-items: center;
-  padding: 47px 0 40px;
+  padding: 30px 0 34px;
 }
 .kicker,
 .stage-label,
@@ -871,12 +871,6 @@ figcaption button:hover {
   }
 }
 
-.portrait {
-  width: min(100%, 510px);
-  height: auto;
-  justify-self: center;
-  mix-blend-mode: multiply;
-}
 .project-layout {
   display: grid;
   grid-template-columns: 1.15fr 1fr;
@@ -918,10 +912,6 @@ figcaption button:hover {
   }
 }
 @media (max-width: 650px) {
-  .portrait {
-    width: min(84%, 310px);
-    grid-row: 1;
-  }
   .project-layout .stage {
     aspect-ratio: 1.16;
   }

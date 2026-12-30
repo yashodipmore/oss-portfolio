@@ -1,0 +1,204 @@
+.portrait-map {
+  min-width: 0;
+  width: min(100%, 560px);
+  justify-self: center;
+}
+.orbit {
+  position: relative;
+  aspect-ratio: 1;
+  width: 100%;
+  isolation: isolate;
+}
+.orbit canvas {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  inset: 0;
+}
+.orbit .portrait {
+  position: absolute;
+  width: 66%;
+  height: auto;
+  left: 17%;
+  top: 17%;
+  mix-blend-mode: multiply;
+  mask-image: radial-gradient(ellipse, black 64%, transparent 76%);
+}
+.orbit .repo-node {
+  position: absolute;
+  z-index: 1;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  width: clamp(40px, 4.5vw, 60px);
+  aspect-ratio: 1;
+  background: white;
+  border: 1px solid #d8dad4;
+  box-shadow: 0 4px 13px #23282212;
+  display: grid;
+  place-items: center;
+  transition:
+    box-shadow 0.22s,
+    border-color 0.22s;
+}
+.orbit .repo-node img {
+  width: 64%;
+  border-radius: 23%;
+}
+.orbit .repo-node[aria-pressed="true"] {
+  border-color: #e56732;
+  box-shadow:
+    0 0 0 5px #ef723b1a,
+    0 5px 16px #2328221c;
+}
+.orbit .repo-node span {
+  position: absolute;
+  white-space: nowrap;
+  top: calc(100% + 7px);
+  border-radius: 6px;
+  background: var(--ink);
+  color: white;
+  font-size: 11px;
+  padding: 5px 9px;
+  pointer-events: none;
+  opacity: 0;
+}
+.orbit .repo-node:hover,
+.orbit .repo-node:focus-visible {
+  z-index: 2;
+}
+.orbit .repo-node:hover span,
+.orbit .repo-node:focus-visible span {
+  opacity: 1;
+}
+.orbit .repo-node:nth-of-type(4) span,
+.orbit .repo-node:nth-of-type(5) span {
+  right: 0;
+}
+.orbit .repo-node:nth-of-type(1) span,
+.orbit .repo-node:nth-of-type(6) span {
+  left: 0;
+}
+.trace {
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr) 36px;
+  gap: 12px;
+  align-items: center;
+  min-height: 92px;
+  text-align: center;
+  font-size: 13px;
+}
+.trace button {
+  width: 36px;
+  height: 36px;
+  background: white;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  display: grid;
+  place-items: center;
+}
+.trace button:hover {
+  color: var(--orange);
+  border-color: var(--orange);
+}
+.trace-meta,
+.trace-meta span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  justify-content: center;
+}
+.trace-meta {
+  font-size: 12px;
+  gap: 12px;
+  margin-bottom: 6px;
+}
+.trace-meta a {
+  font-weight: 600;
+}
+.trace-meta span {
+  color: var(--sub);
+}
+.trace-meta .merged {
+  color: #75469c;
+}
+.trace-meta .open {
+  color: #236e45;
+}
+.trace-meta .closed {
+  color: #a33826;
+}
+.trace-title {
+  font-weight: 500;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.trace-title svg {
+  vertical-align: middle;
+  margin-left: 4px;
+}
+.trace a:hover {
+  color: var(--orange);
+}
+@media (max-width: 650px) {
+  .portrait-map {
+    max-width: 400px;
+  }
+  .trace {
+    font-size: 12px;
+    gap: 6px;
+    min-height: 105px;
+  }
+  .trace-meta {
+    font-size: 11px;
+    gap: 8px;
+  }
+  .orbit .repo-node {
+    width: 42px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .orbit .repo-node[aria-pressed="true"] img {
+    animation: select-branch 0.34s ease-out;
+  }
+  @keyframes select-branch {
+    from {
+      transform: scale(0.75);
+    }
+    to {
+      transform: scale(1);
+    }
+  }
+}
+
+.orbit .dot {
+  --dot: #7d827c;
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: clamp(9px, 2.4%, 14px);
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border: none;
+  padding: 0;
+  background: transparent;
+}
+.orbit .dot::after {
+  content: "";
+  width: 63%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 1px solid var(--dot);
+  background: var(--dot);
+}
+.orbit .dot.issue::after {
+  background: white;
+}
+.orbit .dot[data-active="true"],
+.orbit .dot:hover {
+  --dot: #dc5720;
+}
+.orbit .dot[aria-current="true"]::after,
+.orbit .dot:hover::after {
+  width: 90%;
+  box-shadow: 0 0 0 3px #e5673226;
+}

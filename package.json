@@ -5,7 +5,7 @@
   "scripts": {
     "build": "next build",
     "dev": "next dev",
-    "build:pages": "NEXT_PUBLIC_BASE_PATH=/oss-portfolio next build",
+    "build:pages": "NEXT_PUBLIC_BASE_PATH=/oss-portfolio next build && cp tools/contributions.html out/contributions.html",
     "deploy:pages": "npm run build:pages && gh-pages --dotfiles -d out"
   },
   "repository": {

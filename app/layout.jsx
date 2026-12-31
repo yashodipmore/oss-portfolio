@@ -1,6 +1,5 @@
 import Link from "next/link";
-import BackgroundMusic from "./BackgroundMusic";
-import { ArrowUpRight } from "lucide-react";
+import Header from "./Header";
 import { asset } from "./paths";
 import "./style.css";
 
@@ -19,25 +18,7 @@ export default function Layout({ children }) {
         <a className="skip" href="#main">
           Skip to content
         </a>
-        <header>
-          <div className="wrap nav">
-            <Link href="/" className="brand">
-              <b>
-                ym<span>.</span>
-              </b>{" "}
-              Yashodip More
-            </Link>
-            <nav>
-              <Link href="/contributions/">Contributions</Link>
-              <Link href="/#experience">Experience</Link>
-              <Link href="/#projects">Projects</Link>
-            </nav>
-            <BackgroundMusic src={asset("audio/background.mp3")} />
-            <a className="github" href="https://github.com/yashodipmore">
-              GitHub <ArrowUpRight size={16} />
-            </a>
-          </div>
-        </header>
+        <Header />
         {children}
         <footer className="wrap">
           <Link href="/" className="brand">

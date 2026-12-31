@@ -1,0 +1,208 @@
+.nav {
+  position: sticky;
+  z-index: 10;
+  top: 14px;
+  margin-top: 14px;
+  padding: 12px 14px 12px 18px;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 20px;
+  border: 1px solid #b8c2c3;
+  background:
+    linear-gradient(
+      115deg,
+      #ffe0c9a6,
+      transparent 29%,
+      #ffffff55 64%,
+      #c9e1ec99
+    ),
+    linear-gradient(170deg, #ffffff8c, transparent 55%, #ffffff77), #ffffff82;
+  backdrop-filter: blur(22px) saturate(165%);
+  box-shadow:
+    inset 0 2px 0 #fff,
+    inset 0 -2px 0 #ffffffb8,
+    inset 0 -5px 8px #70959d12,
+    inset 2px 0 0 #ffffffa6,
+    inset -2px 0 0 #ffffffa6,
+    0 6px 18px #2236390c,
+    0 1px 3px #1627230c;
+}
+
+.nav::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(
+      ellipse 190px 64px at var(--light-x, 30%) 0,
+      #fff,
+      transparent
+    ),
+    linear-gradient(105deg, transparent 20%, #ffffff88 30%, transparent 42%);
+}
+
+.nav > * {
+  position: relative;
+}
+
+.nav .brand {
+  justify-self: start;
+  gap: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: -0.65px;
+  white-space: nowrap;
+}
+
+.nav .brand b {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  background: #ee632a;
+  color: white;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: -1.1px;
+  box-shadow: inset 0 1px 0 #ffffff70;
+}
+
+.nav nav,
+.nav-actions {
+  display: flex;
+  align-items: center;
+}
+
+.nav nav {
+  gap: clamp(22px, 3vw, 44px);
+}
+
+.nav nav a {
+  position: relative;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 10px 0;
+}
+
+.nav nav a::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 3px;
+  height: 2px;
+  background: #ea642e;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 180ms ease;
+}
+
+.nav nav a:hover::after,
+.nav nav a[aria-current="page"]::after {
+  transform: scaleX(1);
+}
+
+.nav-actions {
+  justify-self: end;
+  gap: 10px;
+}
+
+.soundtrack button,
+.nav .github {
+  height: 40px;
+  align-items: center;
+  justify-content: center;
+}
+
+.soundtrack button {
+  display: grid;
+  width: 40px;
+  background: #ffffff6b;
+  border: 1px solid #bfc8c7;
+  box-shadow: inset 0 1px 0 #fff;
+}
+
+.soundtrack button:hover {
+  color: var(--orange);
+  background: white;
+}
+
+.nav .github {
+  gap: 12px;
+  background: #20221f;
+  color: white;
+  font-weight: 500;
+  font-size: 13px;
+  padding: 0 17px;
+}
+
+.nav .github:hover {
+  background: #383b37;
+}
+
+@media (max-width: 860px) {
+  .nav {
+    gap: 14px;
+    padding: 10px;
+  }
+  .nav .brand {
+    gap: 8px;
+    font-size: 14px;
+  }
+  .nav nav {
+    gap: 18px;
+  }
+  .nav nav a {
+    font-size: 12px;
+  }
+  .nav .github {
+    padding: 0 12px;
+    gap: 7px;
+  }
+}
+
+@media (max-width: 720px) {
+  :root {
+    scroll-padding-top: 128px;
+  }
+  .nav {
+    top: 8px;
+    margin-top: 8px;
+    grid-template-columns: 1fr auto;
+    gap: 8px;
+    padding: 10px 12px 0;
+  }
+  .nav nav {
+    grid-row: 2;
+    grid-column: 1 / -1;
+    justify-content: space-around;
+    gap: 4px;
+    border-top: 1px solid #c4cac880;
+  }
+  .nav nav a {
+    padding: 11px 0;
+  }
+  .nav-actions {
+    gap: 6px;
+  }
+}
+
+@media (max-width: 380px) {
+  .nav .brand {
+    font-size: 12px;
+    gap: 6px;
+  }
+  .nav .brand b,
+  .soundtrack button {
+    width: 34px;
+    height: 34px;
+  }
+  .nav .github {
+    padding: 0 8px;
+    height: 34px;
+    font-size: 12px;
+  }
+  .nav .github svg {
+    display: none;
+  }
+}

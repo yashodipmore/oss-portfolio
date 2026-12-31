@@ -13,15 +13,14 @@ body:has(.home-intro) {
   isolation: isolate;
 }
 
-.home-background {
+.home-intro::before {
+  content: "";
   position: absolute;
   z-index: -1;
-  top: -90px;
-  bottom: -42px;
+  inset: -90px 0 -42px;
   left: 50%;
   width: 100vw;
   transform: translateX(-50%);
-  overflow: hidden;
   pointer-events: none;
   background:
     radial-gradient(ellipse 60% 82% at 0% 15%, #ffecde, transparent 77%),
@@ -30,10 +29,30 @@ body:has(.home-intro) {
   mask-image: linear-gradient(black 92%, transparent);
 }
 
-.home-background canvas {
+.nameplate {
+  position: relative;
+  isolation: isolate;
+}
+
+.earth {
+  position: absolute;
+  z-index: -1;
+  width: min(94%, 480px);
+  aspect-ratio: 1;
+  top: 50%;
+  left: 75%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  mask-image:
+    linear-gradient(90deg, transparent 0%, #0004 25%, #000 68%),
+    linear-gradient(180deg, transparent 3%, #000 26%, #000 67%, transparent 80%);
+  mask-composite: intersect;
+}
+
+.earth canvas {
+  display: block;
   width: 100%;
   height: 100%;
-  display: block;
 }
 
 .hero .kicker {
@@ -183,8 +202,17 @@ body:has(.home-intro) {
 }
 
 @media (max-width: 650px) {
-  .home-background {
+  .home-intro::before {
     top: -118px;
+  }
+  .earth {
+    width: min(47%, 190px);
+    left: 85%;
+    top: 38%;
+    opacity: 0.68;
+    mask-image:
+      linear-gradient(90deg, transparent, #000 58%),
+      linear-gradient(180deg, #000 66%, transparent 82%);
   }
   .hero .kicker {
     font-size: 10px;

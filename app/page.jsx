@@ -13,7 +13,8 @@ import {
 } from "lucide-react";
 import Stage from "./Stage";
 import ContributionPortrait from "./ContributionPortrait";
-import DotField from "./DotField";
+import Earth from "./Earth";
+import "./home.css";
 import Activity from "./Activity";
 import data from "../public/data/activity.json";
 import { asset } from "./paths";
@@ -118,16 +119,18 @@ export default function Home() {
   return (
     <main id="main" className="wrap">
       <div className="home-intro">
-        <DotField />
         <section className="hero">
           <div className="intro">
             <p className="kicker">
               <i /> SOFTWARE ENGINEER · OPEN SOURCE
             </p>
-            <h1>
-              Yashodip <br />
-              <em>More.</em>
-            </h1>
+            <div className="nameplate">
+              <Earth />
+              <h1>
+                Yashodip <br />
+                <em>More.</em>
+              </h1>
+            </div>
             <p className="lead">
               I build cloud platforms at <strong>dunnhumby</strong> and
               contribute to developer tools like Gemini CLI and LangChain.

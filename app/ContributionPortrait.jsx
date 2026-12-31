@@ -12,6 +12,7 @@ import {
 import Link from "next/link";
 import data from "../public/data/activity.json";
 import { asset } from "./paths";
+import InkPortrait from "./InkPortrait";
 import "./portrait.css";
 
 const branches = [
@@ -97,14 +98,7 @@ export default function ContributionPortrait() {
         aria-label="Explore contributions by repository"
       >
         <canvas aria-hidden="true" ref={canvas} />
-        <img
-          className="portrait"
-          src={asset("assets/yashodip-sketch.webp")}
-          width={1254}
-          height={1254}
-          fetchPriority="high"
-          alt="Ink sketch of Yashodip More against an orange brushstroke"
-        />
+        <InkPortrait />
         {branches.map((branch, i) => {
           const [x, y] = point(branch.angle, 252);
           return (

@@ -16,8 +16,12 @@ const months = [
   "Nov",
   "Dec",
 ];
+const years = [
+  ...new Set(Object.keys(data.days).map((day) => day.slice(0, 4))),
+].reverse();
+
 export default function Activity() {
-  const [year, set] = useState("2026");
+  const [year, set] = useState(years[0]);
   const bins = Array(12).fill(0);
   for (const [day, counts] of Object.entries(data.days))
     if (day.startsWith(year))
@@ -38,7 +42,7 @@ export default function Activity() {
         <label>
           Activity year{" "}
           <select value={year} onChange={(e) => set(e.target.value)}>
-            {["2026", "2025", "2024"].map((y) => (
+            {years.map((y) => (
               <option key={y}>{y}</option>
             ))}
           </select>

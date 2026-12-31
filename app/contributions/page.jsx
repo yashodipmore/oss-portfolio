@@ -1,4 +1,11 @@
 import Archive from "./Archive";
+import data from "../../public/data/activity.json";
+
+const date = new Intl.DateTimeFormat("en-GB", {
+  dateStyle: "long",
+  timeZone: "UTC",
+});
+
 export const metadata = { title: "Contribution archive — Yashodip More" };
 export default function Page() {
   return (
@@ -10,8 +17,9 @@ export default function Page() {
         Contribution archive<span>.</span>
       </h1>
       <p className="lead">
-        Public issues and pull requests I opened between 29 December 2024 and 29
-        December 2026.
+        Public issues and pull requests I opened between{" "}
+        {date.format(new Date(data.start))} and{" "}
+        {date.format(new Date(data.end))}.
       </p>
       <Archive />
     </main>

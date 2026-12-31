@@ -1,8 +1,68 @@
 {
   "user": "yashodipmore",
-  "start": "2024-12-29",
-  "end": "2026-12-29",
+  "start": "2024-12-31",
+  "end": "2026-12-31",
   "rows": [
+    {
+      "author": "yashodipmore",
+      "repo": "yashodipmore/patchloom-mcp",
+      "number": 2,
+      "title": "Release Patchloom MCP v0.3.0",
+      "url": "https://github.com/yashodipmore/patchloom-mcp/pull/2",
+      "kind": "pr",
+      "created": "2026-12-30T18:25:31Z",
+      "closed": "2026-12-30T18:51:46Z",
+      "merged": "2026-12-30T18:51:46Z",
+      "state": "merged"
+    },
+    {
+      "author": "yashodipmore",
+      "repo": "yashodipmore/copilot-sdk",
+      "number": 3,
+      "title": "Fix the Rust session filesystem example link",
+      "url": "https://github.com/yashodipmore/copilot-sdk/pull/3",
+      "kind": "pr",
+      "created": "2026-12-30T03:44:24Z",
+      "closed": null,
+      "merged": null,
+      "state": "open"
+    },
+    {
+      "author": "yashodipmore",
+      "repo": "yashodipmore/copilot-sdk",
+      "number": 2,
+      "title": "Include the shared MCP prompt fixture for four SDKs",
+      "url": "https://github.com/yashodipmore/copilot-sdk/pull/2",
+      "kind": "pr",
+      "created": "2026-12-30T03:43:45Z",
+      "closed": null,
+      "merged": null,
+      "state": "open"
+    },
+    {
+      "author": "yashodipmore",
+      "repo": "yashodipmore/copilot-sdk",
+      "number": 1,
+      "title": "Fix Python embedded resource decoding under -O",
+      "url": "https://github.com/yashodipmore/copilot-sdk/pull/1",
+      "kind": "pr",
+      "created": "2026-12-30T03:41:54Z",
+      "closed": null,
+      "merged": null,
+      "state": "open"
+    },
+    {
+      "author": "yashodipmore",
+      "repo": "openclaw/openclaw",
+      "number": 236014,
+      "title": "[Bug]: Verified backup skips a whole workspace directory when its Linux filename uses a legacy encoding",
+      "url": "https://github.com/openclaw/openclaw/issues/236014",
+      "kind": "issue",
+      "created": "2026-12-30T03:41:20Z",
+      "closed": null,
+      "merged": null,
+      "state": "open"
+    },
     {
       "author": "yashodipmore",
       "repo": "microsoft/copilot-sdk",
@@ -1299,7 +1359,16 @@
       "repositories": 1
     },
     "2026-12-29": {
+      "commits": 9,
       "repositories": 1
+    },
+    "2026-12-30": {
+      "pr": 4,
+      "issue": 1,
+      "commits": 5
+    },
+    "2026-12-31": {
+      "commits": 5
     }
   }
 }

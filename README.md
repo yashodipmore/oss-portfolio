@@ -6,7 +6,7 @@ Engineering experience, projects, and a searchable archive of public GitHub work
 
 ## Two-year activity review
 
-From 29 December 2024 through 29 December 2026 UTC, Yashodip opened 31 PRs and 31 issues across 20 public repositories. Of the PRs, 16 merged, 13 closed without a merge, and 2 were open at collection time. Of the issues, 14 were closed and 17 were open.
+From 31 December 2024 through 31 December 2026 UTC, Yashodip opened 35 PRs and 32 issues across 23 public repositories. Of the PRs, 17 merged, 13 closed without a merge, and 5 were open at collection time. Of the issues, 14 were closed and 18 were open.
 
 | Project | Selected merged work |
 | --- | --- |
@@ -27,6 +27,7 @@ The [dataset](public/data/activity.json) includes the original GitHub URLs, auth
 | [microsoft/copilot-sdk](https://github.com/microsoft/copilot-sdk) | 0 | 0 | 0 | 0 | 4 |
 | [Shahid6174/QBC](https://github.com/Shahid6174/QBC) | 0 | 0 | 0 | 2 | 2 |
 | [riscv/riscv-isa-manual](https://github.com/riscv/riscv-isa-manual) | 1 | 0 | 0 | 1 | 1 |
+| [yashodipmore/copilot-sdk](https://github.com/yashodipmore/copilot-sdk) | 0 | 0 | 3 | 0 | 0 |
 | [yashodipmore/Govt-Billing-Solution-MVP-InAppPurchase](https://github.com/yashodipmore/Govt-Billing-Solution-MVP-InAppPurchase) | 0 | 0 | 0 | 0 | 3 |
 | [yashodipmore/Reimbursement_management_Sarthak](https://github.com/yashodipmore/Reimbursement_management_Sarthak) | 3 | 0 | 0 | 0 | 0 |
 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | 0 | 0 | 0 | 1 | 1 |
@@ -35,10 +36,12 @@ The [dataset](public/data/activity.json) includes the original GitHub URLs, auth
 | [seetadev/GovtInvoice](https://github.com/seetadev/GovtInvoice) | 0 | 1 | 0 | 0 | 1 |
 | [AOSSIE-Org/OpenPeerChat-flutter](https://github.com/AOSSIE-Org/OpenPeerChat-flutter) | 0 | 0 | 0 | 1 | 0 |
 | [layer5io/sistent](https://github.com/layer5io/sistent) | 0 | 1 | 0 | 0 | 0 |
+| [openclaw/openclaw](https://github.com/openclaw/openclaw) | 0 | 0 | 0 | 0 | 1 |
 | [processing/processing-website](https://github.com/processing/processing-website) | 0 | 1 | 0 | 0 | 0 |
 | [Tejaspatil1175/TESCO](https://github.com/Tejaspatil1175/TESCO) | 0 | 1 | 0 | 0 | 0 |
 | [yashodipmore/Govt_Billing_Solution_MVP](https://github.com/yashodipmore/Govt_Billing_Solution_MVP) | 0 | 0 | 0 | 0 | 1 |
 | [yashodipmore/Nokia-Challenge_Sarthak](https://github.com/yashodipmore/Nokia-Challenge_Sarthak) | 0 | 0 | 0 | 0 | 1 |
+| [yashodipmore/patchloom-mcp](https://github.com/yashodipmore/patchloom-mcp) | 1 | 0 | 0 | 0 | 0 |
 | [yashodipmore/Portfolio](https://github.com/yashodipmore/Portfolio) | 1 | 0 | 0 | 0 | 0 |
 
 ## Workstation and activity

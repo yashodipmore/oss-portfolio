@@ -13,6 +13,7 @@ import {
 } from "lucide-react";
 import Stage from "./Stage";
 import ContributionPortrait from "./ContributionPortrait";
+import DotField from "./DotField";
 import Activity from "./Activity";
 import data from "../public/data/activity.json";
 import { asset } from "./paths";
@@ -116,45 +117,50 @@ export default function Home() {
   ];
   return (
     <main id="main" className="wrap">
-      <section className="hero">
-        <div className="intro">
-          <p className="kicker">
-            <i /> SOFTWARE ENGINEER · OPEN SOURCE
-          </p>
-          <h1>
-            Yashodip <br />
-            More<span>.</span>
-          </h1>
-          <p className="lead">
-            I build cloud platforms at <strong>dunnhumby</strong> and contribute
-            to developer tools like Gemini CLI and LangChain.
-          </p>
-          <div className="buttons">
-            <Link className="primary" href="/contributions/">
-              Explore contributions <ArrowRight size={17} />
+      <div className="home-intro">
+        <DotField />
+        <section className="hero">
+          <div className="intro">
+            <p className="kicker">
+              <i /> SOFTWARE ENGINEER · OPEN SOURCE
+            </p>
+            <h1>
+              Yashodip <br />
+              <em>More.</em>
+            </h1>
+            <p className="lead">
+              I build cloud platforms at <strong>dunnhumby</strong> and
+              contribute to developer tools like Gemini CLI and LangChain.
+            </p>
+            <div className="buttons">
+              <Link className="primary" href="/contributions/">
+                Explore contributions <ArrowRight size={17} />
+              </Link>
+              <a
+                className="secondary"
+                href="https://www.linkedin.com/in/yashodipmore22/"
+              >
+                LinkedIn <ArrowUpRight size={16} />
+              </a>
+            </div>
+            <div className="place">
+              <MapPin size={14} /> Gurugram, India
+            </div>
+          </div>
+          <ContributionPortrait />
+        </section>
+        <section className="metrics" aria-label="Two-year GitHub activity">
+          {metrics.map(([Icon, n, label, filter]) => (
+            <Link key={label} href={"/contributions/" + filter}>
+              <span className="metric-icon">
+                <Icon size={24} />
+              </span>
+              <b>{n}</b>
+              <small>{label}</small>
             </Link>
-            <a
-              className="secondary"
-              href="https://www.linkedin.com/in/yashodipmore22/"
-            >
-              LinkedIn <ArrowUpRight size={16} />
-            </a>
-          </div>
-          <div className="place">
-            <MapPin size={14} /> Gurugram, India
-          </div>
-        </div>
-        <ContributionPortrait />
-      </section>
-      <section className="metrics" aria-label="Two-year GitHub activity">
-        {metrics.map(([Icon, n, label, filter]) => (
-          <Link key={label} href={"/contributions/" + filter}>
-            <Icon size={20} />
-            <b>{n}</b>
-            <small>{label}</small>
-          </Link>
-        ))}
-      </section>
+          ))}
+        </section>
+      </div>
       <section className="section" id="work">
         <div className="sectionhead">
           <div>

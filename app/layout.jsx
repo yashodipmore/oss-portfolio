@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Header from "./Header";
+import BackgroundMusic from "./BackgroundMusic";
 import { asset } from "./paths";
 import "./style.css";
 
@@ -19,6 +20,7 @@ export default function Layout({ children }) {
           Skip to content
         </a>
         <Header />
+        <BackgroundMusic src={asset("audio/background.mp3")} />
         {children}
         <footer className="wrap">
           <Link href="/" className="brand">

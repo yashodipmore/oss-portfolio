@@ -72,8 +72,7 @@
   box-shadow: inset 0 1px 0 #ffffff70;
 }
 
-.nav nav,
-.nav-actions {
+.nav nav {
   display: flex;
   align-items: center;
 }
@@ -105,33 +104,12 @@
   transform: scaleX(1);
 }
 
-.nav-actions {
-  justify-self: end;
-  gap: 10px;
-}
-
-.soundtrack button,
 .nav .github {
+  justify-self: end;
   height: 40px;
   border-radius: 3px;
   align-items: center;
   justify-content: center;
-}
-
-.soundtrack button {
-  display: grid;
-  width: 40px;
-  background: #ffffff6b;
-  border: 1px solid #bfc8c7;
-  box-shadow: inset 0 1px 0 #fff;
-}
-
-.soundtrack button:hover {
-  color: var(--orange);
-  background: white;
-}
-
-.nav .github {
   gap: 12px;
   background: #20221f;
   color: white;
@@ -186,9 +164,6 @@
   .nav nav a {
     padding: 11px 0;
   }
-  .nav-actions {
-    gap: 6px;
-  }
 }
 
 @media (max-width: 380px) {
@@ -196,8 +171,7 @@
     font-size: 12px;
     gap: 6px;
   }
-  .nav .brand b,
-  .soundtrack button {
+  .nav .brand b {
     width: 34px;
     height: 34px;
   }

@@ -207,7 +207,7 @@ body:has(.home-intro) {
   }
   .earth {
     width: min(47%, 190px);
-    left: 85%;
+    left: 80%;
     top: 38%;
     opacity: 0.68;
     mask-image:

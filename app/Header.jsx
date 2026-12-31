@@ -3,8 +3,6 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { ArrowUpRight } from "lucide-react";
-import BackgroundMusic from "./BackgroundMusic";
-import { asset } from "./paths";
 import "./header.css";
 
 function reflectLight(event) {
@@ -34,12 +32,9 @@ export default function Header() {
         <Link href="/#experience">Experience</Link>
         <Link href="/#projects">Projects</Link>
       </nav>
-      <div className="nav-actions">
-        <BackgroundMusic src={asset("audio/background.mp3")} />
-        <a className="github" href="https://github.com/yashodipmore">
-          GitHub <ArrowUpRight size={17} />
-        </a>
-      </div>
+      <a className="github" href="https://github.com/yashodipmore">
+        GitHub <ArrowUpRight size={17} />
+      </a>
     </header>
   );
 }

@@ -1,6 +1,6 @@
 :HL["/oss-portfolio/_next/static/chunks/1fasic0ec1_km.css","style"]
 :HC["/",""]
-:HL["/oss-portfolio/_next/static/chunks/3aan63zob-bl1.css","style"]
+:HL["/oss-portfolio/_next/static/chunks/0asi52t3bdmh_.css","style"]
 :HL["/oss-portfolio/assets/owners/google-gemini.webp","image"]
 :HL["/oss-portfolio/assets/owners/langchain-ai.webp","image"]
 :HL["/oss-portfolio/assets/owners/riscv.webp","image"]
@@ -8,4 +8,4 @@
 :HL["/oss-portfolio/assets/owners/CodeForGoodTech.webp","image"]
 :HL["/oss-portfolio/assets/owners/annam-ai.webp","image"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"brjncwSoaxRXJwgNxH6hh","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"-GDgsvPkatV6sc-F6p8hT","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

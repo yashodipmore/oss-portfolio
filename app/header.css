@@ -9,6 +9,7 @@
   align-items: center;
   gap: 20px;
   border: 1px solid #b8c2c3;
+  border-radius: 5px;
   background:
     linear-gradient(
       115deg,
@@ -33,6 +34,7 @@
   content: "";
   position: absolute;
   inset: 0;
+  border-radius: inherit;
   pointer-events: none;
   background:
     radial-gradient(
@@ -59,6 +61,7 @@
 .nav .brand b {
   display: grid;
   place-items: center;
+  border-radius: 3px;
   width: 40px;
   height: 40px;
   background: #ee632a;
@@ -110,6 +113,7 @@
 .soundtrack button,
 .nav .github {
   height: 40px;
+  border-radius: 3px;
   align-items: center;
   justify-content: center;
 }
